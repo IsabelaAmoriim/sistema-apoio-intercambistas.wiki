@@ -57,10 +57,6 @@ As figuras abaixo apresentam exemplos de discussões realizadas pela equipe dura
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/1b14a4d0-3cc2-46fb-b81c-11cc50d73ce9" width="500">
-</p>
-
-<p align="center">
   <img src="https://github.com/user-attachments/assets/2facb9af-3dc8-4ce1-aa75-4cc0440fac98" width="700">
 </p>
 
