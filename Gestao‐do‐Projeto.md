@@ -188,3 +188,15 @@ O gráfico de Burndown foi utilizado para acompanhar a quantidade de trabalho re
 </p>
 
 **Observação:** No gráfico é possível observar que algumas atividades ultrapassam a data de *planned end* da sprint. Isso ocorreu porque o encerramento da sprint no Jira foi realizado posteriormente para fins de documentação do projeto, especificamente para a gravação do vídeo solicitado na disciplina, no qual era necessário apresentar o backlog e o acompanhamento das tarefas na ferramenta. Ressalta-se que as atividades previstas para a sprint foram concluídas dentro do prazo planejado.
+
+## Organização do Projeto
+
+Durante o desenvolvimento do trabalho, a equipe utilizou o Notion para organizar os materiais da disciplina, centralizando entregas, imagens, documentação e o relatório final.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c296f17d-4686-4395-b5d6-fec9102bfe26" width="600">
+</p>
+
+<p align="center">
+  <em>Figura – Estrutura de organização do projeto no Notion.</em>
+</p>
