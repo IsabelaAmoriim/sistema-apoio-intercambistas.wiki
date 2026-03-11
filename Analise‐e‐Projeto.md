@@ -1,0 +1,65 @@
+# Análise e Projeto do Software
+
+## Projeto Arquitetural
+
+O sistema foi desenvolvido utilizando uma arquitetura baseada no padrão MVC (Model-View-Controller).
+
+- **Model:** responsável pela representação das entidades do sistema e pela interação com o banco de dados.
+- **View:** responsável pela interface do usuário, implementada utilizando HTML, CSS e JavaScript.
+- **Controller:** responsável pela lógica da aplicação e pelas rotas do Flask.
+
+Essa arquitetura facilita a organização do código e a separação de responsabilidades dentro do sistema.
+
+## Estrutura do Projeto
+
+A estrutura do projeto é organizada da seguinte forma:
+app.py
+models.py
+templates/
+static/
+instance/
+uploads/documents/
+
+**app.py**
+Contém as rotas principais da aplicação e a lógica de controle do sistema.
+
+**models.py**
+Define as entidades do sistema e a estrutura do banco de dados.
+
+**templates/**
+Contém as páginas HTML renderizadas pelo Flask.
+
+**static/**
+Contém arquivos estáticos como CSS, JavaScript e imagens.
+
+**instance/**
+Contém o banco de dados SQLite utilizado pela aplicação.
+
+**uploads/documents/**
+Diretório utilizado para armazenamento dos documentos enviados pelos usuários.
+
+## Principais Entidades do Sistema
+
+O sistema possui as seguintes entidades principais:
+
+- Usuário
+- País
+- Universidade
+- Documento
+- Edital
+- Inscrição
+
+Essas entidades se relacionam para representar o processo de inscrição em editais de intercâmbio.
+
+## Princípios de Projeto
+
+Durante o desenvolvimento do sistema foram aplicados alguns princípios de engenharia de software:
+
+**Separação de responsabilidades**
+A lógica da aplicação foi separada entre backend e frontend.
+
+**Reutilização de código**
+Funções e componentes foram organizados para permitir reutilização em diferentes partes do sistema.
+
+**Modularização**
+O código foi estruturado em módulos, facilitando manutenção e evolução futura do sistema.
