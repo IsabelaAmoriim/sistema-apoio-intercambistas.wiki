@@ -36,6 +36,7 @@ Devido ao tamanho reduzido da equipe, os papéis de Product Owner e Scrum Master
 - Total de sprints: 4
 - Ferramenta de gestão: Jira Software
 
+## SPRINTS
 ## Sprint 1 – Ajustes iniciais do projeto
 
 ### Tasks
