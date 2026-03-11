@@ -64,4 +64,8 @@ Funções e componentes foram organizados para permitir reutilização em difere
 **Modularização**
 O código foi estruturado em módulos, facilitando manutenção e evolução futura do sistema.
 
-<img width="4138" height="6660" alt="User and Document-2026-03-11-033206" src="https://github.com/user-attachments/assets/49a033e1-c1f9-4d41-a29f-9d4933ae6619" />
+## Diagrama de Classes
+
+O diagrama abaixo apresenta as principais entidades do sistema e seus relacionamentos.
+
+<img src="https://github.com/user-attachments/assets/49a033e1-c1f9-4d41-a29f-9d4933ae6619" width="800">
