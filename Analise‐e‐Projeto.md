@@ -4,11 +4,13 @@
 
 O sistema foi desenvolvido utilizando uma arquitetura baseada no padrão MVC (Model-View-Controller).
 
-- **Model:** responsável pela representação das entidades do sistema e pela interação com o banco de dados.
-- **View:** responsável pela interface do usuário, implementada utilizando HTML, CSS e JavaScript.
-- **Controller:** responsável pela lógica da aplicação e pelas rotas do Flask.
+- **Model:** responsável pela representação das entidades do sistema e pela interação com o banco de dados SQLite.
 
-Essa arquitetura facilita a organização do código e a separação de responsabilidades dentro do sistema.
+- **View:** responsável pela interface do usuário, implementada por meio de páginas HTML estilizadas com CSS e, quando necessário, JavaScript.
+
+- **Controller:** responsável pela lógica da aplicação e pelo controle das requisições HTTP, implementado por meio das rotas do framework Flask.
+
+Essa arquitetura facilita a organização do código, promovendo separação de responsabilidades e maior manutenção do sistema.
 
 ## Estrutura do Projeto
 
