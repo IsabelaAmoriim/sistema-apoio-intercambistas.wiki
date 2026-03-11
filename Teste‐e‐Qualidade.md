@@ -46,6 +46,8 @@ Embora o projeto não tenha utilizado ferramentas automatizadas de testes ou bib
 
 O projeto não utilizou ferramentas automatizadas de medição de cobertura de testes. No entanto, todas as funcionalidades implementadas foram testadas manualmente pelos integrantes da equipe ao final de cada sprint, garantindo que os principais fluxos do sistema fossem validados antes da continuidade do desenvolvimento.
 
+As figuras abaixo apresentam exemplos de discussões realizadas pela equipe durante o processo de testes do sistema.
+
 <img width="852" height="646" alt="image" src="https://github.com/user-attachments/assets/c7c42610-2d04-47d7-a4dc-d5c54dc20e4d" />
 <img width="1303" height="279" alt="image" src="https://github.com/user-attachments/assets/cfbffed1-9555-4196-9fe1-991ec17d7558" />
 <img width="916" height="624" alt="image" src="https://github.com/user-attachments/assets/1b14a4d0-3cc2-46fb-b81c-11cc50d73ce9" />
