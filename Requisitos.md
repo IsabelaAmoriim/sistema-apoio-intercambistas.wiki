@@ -1,4 +1,10 @@
 # Requisitos do Sistema
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/11f9403e-d164-4c69-9de5-b918109358ec" width="180">
+</p>
+
+<h1 align="center">Sistema de Apoio a Intercambistas</h1>
+<p align="center"><b>SAI</b></p>
 
 ## Histórias de Usuário
 
