@@ -48,8 +48,19 @@ O projeto não utilizou ferramentas automatizadas de medição de cobertura de t
 
 As figuras abaixo apresentam exemplos de discussões realizadas pela equipe durante o processo de testes do sistema.
 
-<img width="852" height="646" alt="image" src="https://github.com/user-attachments/assets/c7c42610-2d04-47d7-a4dc-d5c54dc20e4d" />
-<img width="1303" height="279" alt="image" src="https://github.com/user-attachments/assets/cfbffed1-9555-4196-9fe1-991ec17d7558" />
-<img width="916" height="624" alt="image" src="https://github.com/user-attachments/assets/1b14a4d0-3cc2-46fb-b81c-11cc50d73ce9" />
-<img width="996" height="333" alt="image" src="https://github.com/user-attachments/assets/2facb9af-3dc8-4ce1-aa75-4cc0440fac98" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c7c42610-2d04-47d7-a4dc-d5c54dc20e4d" width="500">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cfbffed1-9555-4196-9fe1-991ec17d7558" width="700">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1b14a4d0-3cc2-46fb-b81c-11cc50d73ce9" width="500">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2facb9af-3dc8-4ce1-aa75-4cc0440fac98" width="700">
+</p>
 
