@@ -52,16 +52,9 @@ O sistema foi desenvolvido utilizando as seguintes tecnologias:
 
 ## Telas do sistema
 
-(Adicionar aqui prints do sistema)
-
-Exemplos:
-- Tela de login
-- Tela de cadastro
-- Listagem de editais
-- Detalhes do edital
-- Checklist de documentos
-
 <img width="1600" height="807" alt="image" src="https://github.com/user-attachments/assets/1923e043-eb25-420e-b614-400c4400a6ce" />
 <img width="1600" height="809" alt="image" src="https://github.com/user-attachments/assets/0ca9e373-d846-4bf7-87ba-c429b7f174cd" />
 <img width="1600" height="806" alt="image" src="https://github.com/user-attachments/assets/f45ce0b1-430f-4e26-b6a5-05e06a8e35e9" />
+
+
 
