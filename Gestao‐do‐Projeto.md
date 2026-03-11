@@ -67,3 +67,21 @@ Durante o desenvolvimento, as histórias foram priorizadas e implementadas ao lo
 ## Transbordos
 
 Durante o desenvolvimento do projeto, algumas tarefas precisaram ser reorganizadas entre sprints devido ao nível de complexidade de determinadas funcionalidades. No entanto, todas as histórias principais foram concluídas até o final do projeto.
+
+## Burndown Chart
+
+O gráfico de Burndown foi utilizado para acompanhar a quantidade de trabalho restante ao longo das sprints, permitindo verificar se a equipe estava progredindo conforme o planejamento.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f1732c50-45e5-4911-b25c-446adc0cac59" width="700">
+</p>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f4ec9a26-0a26-4c11-963e-3e2bf7bf37f8" width="700">
+</p>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/b7defba9-7442-4abe-acc1-12049eb6bf7d" width="700">
+</p>
+
+**Observação:** No gráfico é possível observar que algumas atividades ultrapassam a data de *planned end* da sprint. Isso ocorreu porque o encerramento da sprint no Jira foi realizado posteriormente para fins de documentação do projeto, especificamente para a gravação do vídeo solicitado na disciplina, no qual era necessário apresentar o backlog e o acompanhamento das tarefas na ferramenta. Ressalta-se que as atividades previstas para a sprint foram concluídas dentro do prazo planejado.
