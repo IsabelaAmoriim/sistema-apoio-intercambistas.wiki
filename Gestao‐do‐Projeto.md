@@ -36,27 +36,128 @@ Devido ao tamanho reduzido da equipe, os papéis de Product Owner e Scrum Master
 - Total de sprints: 4
 - Ferramenta de gestão: Jira Software
 
-## Sprint 1
+## Sprints do Projeto
 
-Objetivo: organização inicial do projeto.
+As sprints do projeto foram organizadas e acompanhadas através da ferramenta Jira Software, onde cada história de usuário foi dividida em subtarefas distribuídas entre os membros da equipe.
 
-Atividades realizadas:
+---
 
+## Sprint 1 – Ajustes iniciais do projeto
+
+**Objetivo:** organização inicial do projeto e preparação do ambiente de desenvolvimento.
+
+### Tasks
 - Criação do repositório no GitHub
-- Definição das tecnologias utilizadas
-- Definição do escopo do sistema
-- Escrita e organização das histórias no backlog
+- Definição da linguagem e tecnologias utilizadas
+- Definição final do escopo do sistema
+- Escrita e organização das histórias de usuário no backlog
 
-## Sprint 2, 3 e 4
+### História 1
+**Como estudante, quero me cadastrar no sistema para poder acessar as funcionalidades básicas.**
 
-Durante essas sprints foram desenvolvidas as funcionalidades principais do sistema, incluindo:
+#### Subtasks
+- Testar funcionalidade de cadastro
+- Criar modelo de usuário no backend
+- Implementar rota de cadastro
+- Criar tabela de usuários
+- Criar estrutura do banco SQLite
+- Criar formulário HTML de cadastro
 
-- Cadastro e autenticação de usuários
-- Cadastro de países, universidades e documentos
-- Cadastro e visualização de editais
-- Inscrição em editais
-- Upload de documentos
-- Visualização de checklist de documentos
+### História 2
+**Como estudante, quero realizar login no sistema para acessar minha área restrita.**
+
+#### Subtasks
+- Testar login
+- Verificar usuário no banco
+- Criar formulário HTML de login
+- Implementar rota de login
+- Implementar sessão simples
+
+---
+
+## Sprint 2
+
+### História 1
+**Como administrador, quero cadastrar e editar países disponíveis para intercâmbio.**
+
+#### Subtasks
+- Modelagem da entidade País no banco de dados
+- Implementação da estrutura de backend para País
+- Implementação das rotas relacionadas a País
+- Desenvolvimento da interface de cadastro de País
+- Desenvolvimento da interface de listagem de países
+- Integração entre frontend e backend (País)
+- Implementação de melhoria de segurança no sistema de autenticação
+- Testes das funcionalidades relacionadas a País
+
+### História 2
+**Como administrador, quero cadastrar a lista de documentos exigidos para o intercâmbio.**
+
+#### Subtasks
+- Modelagem da entidade Documento no banco de dados
+- Implementação da estrutura de backend para Documento
+- Implementação das rotas relacionadas a Documento
+- Desenvolvimento da interface de cadastro de Documento
+- Desenvolvimento da interface de edição de documentos
+- Integração entre frontend e backend (Documento)
+- Testes das funcionalidades relacionadas a Documento
+
+---
+
+## Sprint 3
+
+### História 1
+**Como administrador, quero cadastrar universidades vinculadas a um país.**
+
+#### Subtasks
+- Modelagem da entidade Universidade no banco de dados
+- Implementação da estrutura de backend para Universidade
+- Implementação das rotas relacionadas a Universidade
+- Desenvolvimento da interface de cadastro de Universidade
+- Modelagem da entidade Edital no banco de dados
+- Implementação do vínculo entre Universidade e País
+- Integração entre frontend e backend (Universidade)
+- Testes das funcionalidades relacionadas a Universidade e Editais
+
+---
+
+## Sprint 4
+
+### História 1
+**Como estudante, quero visualizar uma lista de editais disponíveis para intercâmbio.**
+
+#### Subtasks
+- Implementação da entidade Inscrição no banco de dados
+- Implementação da estrutura de backend para Inscrição
+- Implementação da rota para listar editais disponíveis
+- Desenvolvimento da interface de listagem de editais
+- Exibição das informações de país associadas ao edital
+- Integração entre frontend e backend da listagem de editais
+- Testes da funcionalidade de visualização de editais
+
+### História 2
+**Como estudante, quero visualizar detalhes de um edital.**
+
+#### Subtasks
+- Implementação da rota de visualização de detalhes do edital
+- Implementação da lógica de verificação de datas do edital
+- Desenvolvimento da interface da página de detalhes do edital
+- Exibição das informações de universidade associada ao edital
+- Implementação da funcionalidade de inscrição em edital
+- Integração entre frontend e backend da inscrição
+- Testes da funcionalidade de inscrição em edital
+
+### História 3
+**Como estudante, quero visualizar um checklist de documentos necessários para o intercâmbio.**
+
+#### Subtasks
+- Modelagem da relação Inscrição ↔ Documentos exigidos
+- Implementação da estrutura de backend para gerenciamento de documentos da inscrição
+- Implementação da rota para listar documentos obrigatórios do edital
+- Implementação da funcionalidade de upload de documentos
+- Desenvolvimento da interface de checklist de documentos da inscrição
+- Integração entre frontend e backend do upload de documentos
+- Testes da funcionalidade de checklist e upload de documentos
 
 ## Backlog
 
