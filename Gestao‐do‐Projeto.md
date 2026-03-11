@@ -65,8 +65,7 @@ O backlog inicial foi composto por 8 histórias principais relacionadas às func
 Durante o desenvolvimento, as histórias foram priorizadas e implementadas ao longo das sprints, resultando na implementação completa das funcionalidades planejadas.
 
 ## Transbordos
-
-Durante o desenvolvimento do projeto, algumas tarefas precisaram ser reorganizadas entre sprints devido ao nível de complexidade de determinadas funcionalidades. No entanto, todas as histórias principais foram concluídas até o final do projeto.
+Durante o desenvolvimento do projeto não ocorreram transbordos entre sprints. Todas as tarefas planejadas para cada sprint foram concluídas dentro do prazo estabelecido. O encerramento de algumas sprints no Jira foi realizado posteriormente apenas para fins de documentação e apresentação do projeto, não representando atraso na execução das atividades.
 
 ## Burndown Chart
 
