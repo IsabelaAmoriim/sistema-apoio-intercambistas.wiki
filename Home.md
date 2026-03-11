@@ -18,16 +18,26 @@ Além disso, o sistema também permite que estudantes aprovados para um mesmo de
 
 ## Funcionalidades principais
 
-Entre as principais funcionalidades do sistema estão:
+O sistema possui funcionalidades voltadas tanto para estudantes quanto para administradores.
+
+### Funcionalidades para estudantes
 
 - Cadastro e login de estudantes
-- Visualização de editais de intercâmbio
-- Visualização de países e universidades disponíveis
-- Inscrição em editais
-- Checklist de documentos necessários
-- Upload de documentos para candidatura
-- Fórum de discussões entre estudantes
-- Rede de contatos entre estudantes aprovados
+- Visualização de editais de intercâmbio disponíveis
+- Visualização de países e universidades vinculados aos editais
+- Inscrição em editais de intercâmbio
+- Visualização de checklist de documentos necessários para candidatura
+- Upload de documentos exigidos para participação no edital
+- Acompanhamento do status da candidatura
+
+### Funcionalidades para administradores
+
+- Cadastro e gerenciamento de países disponíveis para intercâmbio
+- Cadastro e gerenciamento de universidades vinculadas aos países
+- Cadastro da lista de documentos exigidos para candidatura
+- Criação e gerenciamento de editais de intercâmbio utilizando países, universidades e documentos cadastrados
+- Visualização das candidaturas realizadas pelos estudantes
+- Aprovação ou reprovação das candidaturas enviadas pelos estudantes
 
 ## Tecnologias utilizadas
 
