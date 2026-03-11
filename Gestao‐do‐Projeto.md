@@ -18,10 +18,10 @@ O projeto foi desenvolvido por uma equipe composta pelos seguintes integrantes:
 Responsável por priorizar o backlog do produto e definir as histórias de usuário.
 
 **Equipe de Desenvolvimento**
-- Clara Magalhães dos Santos
-- Breno Enedino Carrijo Pereira
-- Patrick Ramos Barbosa
-- Eduardo Souza Rocha
+- Clara Magalhães dos Santos -> frontend
+- Breno Enedino Carrijo Pereira -> modelagem do banco
+- Patrick Ramos Barbosa -> backend
+- Eduardo Souza Rocha -> rotas e integração
 
 Responsáveis pela implementação das funcionalidades do sistema.
 
